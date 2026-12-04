@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Türker — Personal Site</title>
+  <meta name="description" content="Personal one-page site of Türker: a student who loves music, sports, and food.">
+  <link rel="icon" type="image/jpeg" href="images/mascot.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="nav-brand" href="#cover">Türker</a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        Menu
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a class="nav-link is-active" href="#cover">Cover</a></li>
+        <li><a class="nav-link" href="#about">About Me</a></li>
+        <li><a class="nav-link" href="#interests">My Interests</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Cover Section -->
+    <section class="section-cover" id="cover" aria-labelledby="cover-heading">
+      <div class="cover-media">
+        <img
+          class="cover-image"
+          src="images/cover.jpg"
+          alt="Blueprint-style illustration on deep blue grid paper showing a fox with an orange scarf sitting on a cliff overlooking a musical amphitheater, a sports stadium with an orange running track, and a food truck plaza."
+        >
+        <div class="cover-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container cover-content">
+        <div class="cover-card">
+          <span class="badge">Personal Blueprint</span>
+          <h1 id="cover-heading">Türker</h1>
+          <p class="cover-intro">
+            Welcome to my corner of the web—a student's playful map of favorite tracks, active days, and good food.
+          </p>
+          <div class="cover-actions">
+            <a class="btn btn-primary" href="#about">Meet the Fox</a>
+            <a class="btn btn-outline" href="#interests">See My Interests</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-divider wave-cover-to-about" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path class="wave-accent-line" d="M0,56 C240,108 480,8 720,58 C960,108 1200,14 1440,54" fill="none"></path>
+          <path class="wave-fill-deep" d="M0,62 C240,114 480,14 720,64 C960,114 1200,20 1440,60 L1440,110 L0,110 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section section-about" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <figure class="mascot-frame reveal">
+          <img
+            src="images/mascot.jpg"
+            alt="Playful blueprint illustration of a smiling orange-and-blue fox mascot standing with hands on hips inside white technical measurement lines on a deep blue grid."
+            loading="lazy"
+          >
+        </figure>
+
+        <div class="about-copy reveal">
+          <span class="section-tag">About Me</span>
+          <h2 id="about-heading">Hey, I'm Türker</h2>
+          <p class="about-text">
+            I'm Türker, a student who spends most of my days studying and picking up new ideas along the way. Whenever I take a break from my desk, you'll almost always find me listening to music. This little blueprint fox is my guide through the things I enjoy most, from favorite playlists to sports and great food.
+          </p>
+          <a class="btn btn-primary" href="#interests">Explore What I Love</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider wave-about-to-interests" aria-hidden="true">
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path class="wave-accent-line" d="M0,48 C320,2 620,98 960,52 C1180,22 1340,66 1440,50" fill="none"></path>
+        <path class="wave-fill-base" d="M0,54 C320,8 620,104 960,58 C1180,28 1340,72 1440,56 L1440,110 L0,110 Z"></path>
+      </svg>
+    </div>
+
+    <!-- My Interests Section -->
+    <section class="section section-interests" id="interests" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Interests</span>
+          <h2 id="interests-heading">Three Things That Keep Me Going</h2>
+          <p class="section-subtitle">
+            Each card highlights one part of the world mapped out on the cover above.
+          </p>
+        </div>
+
+        <div class="interests-grid">
+          <article class="interest-card reveal">
+            <div class="card-media">
+              <img
+                src="images/card1.jpg"
+                alt="Blueprint illustration of the fox mascot sitting on a wooden stool playing an orange acoustic guitar on a deep blue technical grid."
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="card-number">01</span>
+              <h3>Music</h3>
+              <p>
+                From study sessions to late-night walks, listening to music sets the pace for my whole day and always keeps new melodies on repeat.
+              </p>
+            </div>
+          </article>
+
+          <article class="interest-card reveal">
+            <div class="card-media">
+              <img
+                src="images/card2.jpg"
+                alt="Blueprint illustration of the fox mascot in a soccer kit kicking an orange soccer ball surrounded by white geometric measurement lines on a deep blue grid."
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="card-number">02</span>
+              <h3>Sports</h3>
+              <p>
+                Nothing resets a busy study week like getting active, watching a great match, and enjoying the energy and teamwork of sports.
+              </p>
+            </div>
+          </article>
+
+          <article class="interest-card reveal">
+            <div class="card-media">
+              <img
+                src="images/card3.jpg"
+                alt="Blueprint illustration of the smiling fox mascot holding a large caliper to measure a layered cheeseburger on a deep blue technical grid."
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <span class="card-number">03</span>
+              <h3>Food</h3>
+              <p>
+                Great meals deserve precision and curiosity—from stacked burgers to new neighborhood spots, good food is always worth exploring.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider wave-interests-to-contact" aria-hidden="true">
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path class="wave-accent-line" d="M0,64 C280,12 560,100 880,44 C1120,4 1300,72 1440,46" fill="none"></path>
+        <path class="wave-fill-deep" d="M0,70 C280,18 560,106 880,50 C1120,10 1300,78 1440,52 L1440,110 L0,110 Z"></path>
+      </svg>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="section-tag">Contact</span>
+          <h2 id="contact-heading">Say Hello</h2>
+          <p class="contact-text">
+            Want to connect, share a music recommendation, or talk about sports and favorite food spots? Pick a link below to reach out.
+          </p>
+          <div class="contact-links">
+            <a class="btn btn-primary" href="mailto:turker@example.com">Email Me</a>
+            <a class="btn btn-outline" href="https://open.spotify.com" target="_blank" rel="noopener noreferrer">Spotify</a>
+            <a class="btn btn-outline" href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-outline" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="wave-divider wave-contact-to-footer" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path class="wave-fill-footer" d="M0,44 C360,90 720,0 1080,48 C1260,72 1360,56 1440,42 L1440,90 L0,90 Z"></path>
+    </svg>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-owner">Made for Türker</p>
+      <p class="footer-note">The images on this site were made with AI.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
